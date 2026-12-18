@@ -1,0 +1,9 @@
+{
+  "points": [
+    {"name": "Sun", "l_deg": 0, "b_deg": 0, "dist_kpc": 0},
+    {"name": "Sagittarius A*", "l_deg": 0, "b_deg": 0, "dist_kpc": 8.2},
+    {"name": "Orion Nebula", "l_deg": 209, "b_deg": -19, "dist_kpc": 0.41},
+    {"name": "Cygnus X", "l_deg": 80, "b_deg": 0, "dist_kpc": 1.4},
+    {"name": "Perseus arm point", "l_deg": 135, "b_deg": 0, "dist_kpc": 2.0}
+  ]
+}
